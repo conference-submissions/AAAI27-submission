@@ -1,0 +1,5 @@
+total_gpu_cap,gpu_count,per_gpu_cap,model,throughput_images_per_sec,status
+2800,1,700,vgg16,5841.35,ok
+2800,2,700,vgg16,8314.29,ok
+2800,3,700,vgg16,10684.20,ok
+2800,4,700,vgg16,11361.81,ok
